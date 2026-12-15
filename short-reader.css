@@ -1,0 +1,34 @@
+.qr-data-card .qt-short-load {
+    display: block;
+    margin: 10px 0 0;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid #64b5f6;
+    border-radius: 6px;
+    font: 600 0.95rem/1.4 system-ui, sans-serif;
+    background: #102a42;
+    color: #c6e7ff;
+    cursor: pointer;
+}
+.qr-data-card .qt-short-load:disabled { opacity: 0.65; }
+.qt-short-output a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-right: 14px;
+    text-decoration: underline;
+}
+.qt-short-output a:first-of-type { display: flex; width: fit-content; }
+.qr-data-card .qt-short-output:not(:empty) {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #444;
+    max-height: 36vh;
+    overflow: auto;
+    overscroll-behavior: contain;
+    font: 1rem/1.55 system-ui, sans-serif;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    user-select: text;
+}
