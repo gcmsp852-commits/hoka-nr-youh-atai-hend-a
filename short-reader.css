@@ -32,3 +32,76 @@
     word-break: normal;
     user-select: text;
 }
+
+.qr-data-card .qt-protected {
+    color: #edf3f8;
+    font: 400 0.93rem/1.5 system-ui, sans-serif;
+    text-align: left;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+.qt-protected [hidden], .qt-protected :empty:is(p, div) { display: none !important; }
+.qt-protected .qt-protected-signature { color: #ffda79; }
+.qt-protected .qt-protected-signature[data-verified="true"] { color: #7be4b3; }
+.qt-protected p { margin: 0.45rem 0; }
+.qt-protected .qt-protected-status[data-error="true"] { color: #ffacaa; }
+.qt-protected .qt-protected-fingerprint,
+.qt-protected .qt-protected-help {
+    color: #bdc8d4;
+    font-size: 0.83rem;
+}
+.qt-protected .qt-protected-fingerprint {
+    font-family: monospace;
+    margin: 0.5rem 0;
+}
+.qr-data-card .qt-protected-field {
+    font-size: 0.94rem;
+    color: #dce5ef;
+    margin: 0.75rem 0 0.25rem;
+}
+.qr-data-card .qt-protected input,
+.qr-data-card .qt-protected button {
+    display: block;
+    box-sizing: border-box;
+    margin: 0.4rem 0 0;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.55rem;
+    border: 1px solid #63768a;
+    border-radius: 6px;
+    font: inherit;
+}
+.qr-data-card .qt-protected input {
+    color: white;
+    background: #141d28;
+    font-size: 1rem;
+    text-align: left;
+}
+.qr-data-card .qt-protected input[type="file"] { font-size: 0.87rem; }
+.qr-data-card .qt-protected button {
+    color: #d8eeff;
+    background: #12314d;
+    font-weight: 600;
+    border-color: #72bbf5;
+    cursor: pointer;
+}
+.qr-data-card .qt-protected button:disabled { opacity: 0.65; }
+.qr-data-card .qt-protected .qt-protected-close {
+    color: #e0e9ef;
+    background: transparent;
+    border-color: #778491;
+    margin-top: 0.8rem;
+}
+.qt-protected-output {
+    font-size: 1rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    margin-top: 0.65rem;
+    user-select: text;
+}
+@media print {
+    .qt-protected { display: none !important; }
+}
